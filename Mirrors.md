@@ -28,7 +28,7 @@ Please note that, similarly, OSDN automatically redirects to [their nearest mirr
 
 For instance, if I myself ask a file for [osdn.net](https://osdn.net/), I note it is actually downloaded from:
 
-- http://c3sl.dl.osdn.jp/storage/g/k/ka/kamarada/15.1/openSUSE_Leap_15.1/ (C3SL, Parana, Brazil, South America)
+- http://c3sl.dl.osdn.jp/storage/g/k/ka/kamarada/15.1/ (C3SL, Parana, Brazil, South America)
 
 [OSDN mirrors](https://osdn.net/docs/Mirrors) must be added manually.
 
@@ -49,11 +49,43 @@ http://c3sl.dl.osdn.jp/storage/g/k/ka/kamarada/15.1/
 ### :us: United States
 
 - [Princeton University Mathematics Department](https://www.math.princeton.edu/) - Princeton, New Jersey
+
+http://pumath.dl.osdn.jp/storage/g/k/ka/kamarada/15.1/
+
+```
+# zypper addrepo -f -K -n "Linux Kamarada" http://pumath.dl.osdn.jp/storage/g/k/ka/kamarada/15.1/openSUSE_Leap_15.1/ kamarada
+```
+
 - [Constant Hosting](https://www.constant.com/) - Piscataway, New Jersey
+
+https://osdn.mirror.constant.com/storage/g/k/ka/kamarada/15.1/
+
+```
+# zypper addrepo -f -K -n "Linux Kamarada" https://osdn.mirror.constant.com/storage/g/k/ka/kamarada/15.1/openSUSE_Leap_15.1/ kamarada
+```
+
 - [GigeNET](http://gigenet.com/) - Chicago, Illinois
-- [tcpdiag](http://mirrors.tcpdiag.net/) - Pasadena, California
+
+https://mirrors.gigenet.com/OSDN/storage/g/k/ka/kamarada/15.1/
+
+```
+# zypper addrepo -f -K -n "Linux Kamarada" https://mirrors.gigenet.com/OSDN/storage/g/k/ka/kamarada/15.1/openSUSE_Leap_15.1/ kamarada
+```
+
 - [xTom.com Inc.](https://xtom.com/) - Los Angels, California
+
+https://mirrors.xtom.com/osdn/storage/g/k/ka/kamarada/15.1/
+
+```
+# zypper addrepo -f -K -n "Linux Kamarada" https://mirrors.xtom.com/osdn/storage/g/k/ka/kamarada/15.1/openSUSE_Leap_15.1/ kamarada
+```
 
 ### :de: Germany
 
 - [RWTH Aachen University](http://www.rwth-aachen.de/) - Aachen, NRW
+
+http://rwthaachen.dl.osdn.jp/storage/g/k/ka/kamarada/15.1/
+
+```
+# zypper addrepo -f -K -n "Linux Kamarada" http://rwthaachen.dl.osdn.jp/storage/g/k/ka/kamarada/15.1/openSUSE_Leap_15.1/ kamarada
+```
