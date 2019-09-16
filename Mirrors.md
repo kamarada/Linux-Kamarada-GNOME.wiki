@@ -24,14 +24,36 @@ Once built, Linux Kamarada packages and images are downloaded from OBS and uploa
 
 - https://osdn.net/projects/kamarada/storage/15.1/
 
-To add that repository to the system:
-
-```
-# zypper addrepo -f -K -n "Linux Kamarada" https://osdn.net/projects/kamarada/storage/15.1/openSUSE_Leap_15.1/ kamarada
-```
-
 Please note that, similarly, OSDN automatically redirects to [their nearest mirror to you](https://osdn.net/docs/Mirrors).
 
 For instance, if I myself ask a file for [osdn.net](https://osdn.net/), I note it is actually downloaded from:
 
 - http://c3sl.dl.osdn.jp/storage/g/k/ka/kamarada/15.1/openSUSE_Leap_15.1/ (C3SL, Parana, Brazil, South America)
+
+[OSDN mirrors](https://osdn.net/docs/Mirrors) must be added manually.
+
+The following non exhaustive list shows mirrors available for some of the countries that have visited the Linux Kamarada website the most according to [Google Analytics](https://analytics.google.com/) since the website conception in [Nov/2015](https://kamarada.github.io/en/2015/11/04/opensuse-leap-42-1-becomes-first-hybrid-distribution/).
+
+For a comprehensive list of mirrors, please visit [OSDN Docs](https://osdn.net/docs/Mirrors).
+
+### :brazil: Brazil
+
+- [UFPR C3SL](http://www.c3sl.ufpr.br/) - Parana
+
+http://c3sl.dl.osdn.jp/storage/g/k/ka/kamarada/15.1/
+
+```
+# zypper addrepo -f -K -n "Linux Kamarada" http://c3sl.dl.osdn.jp/storage/g/k/ka/kamarada/15.1/openSUSE_Leap_15.1/ kamarada
+```
+
+### :us: United States
+
+- [Princeton University Mathematics Department](https://www.math.princeton.edu/) - Princeton, New Jersey
+- [Constant Hosting](https://www.constant.com/) - Piscataway, New Jersey
+- [GigeNET](http://gigenet.com/) - Chicago, Illinois
+- [tcpdiag](http://mirrors.tcpdiag.net/) - Pasadena, California
+- [xTom.com Inc.](https://xtom.com/) - Los Angels, California
+
+### :de: Germany
+
+- [RWTH Aachen University](http://www.rwth-aachen.de/) - Aachen, NRW
