@@ -4,6 +4,8 @@ This page lists mirror servers where you can download Linux Kamarada packages an
 
 Linux Kamarada building and packaging occurs at [OBS](https://build.opensuse.org/). So, new packages and images should arrive there first.
 
+**Please note that the OBS repo is a staging area between development and production, actually not recommended for everyday usage. Check the [OSDN mirrors](#osdn) below.**
+
 - https://download.opensuse.org/repositories/home:/kamarada:/15.1/
 
 To add that repository to the system:
@@ -62,6 +64,14 @@ https://osdn.mirror.constant.com/storage/g/k/ka/kamarada/15.1/
 
 ```
 # zypper addrepo -f -K -n "Linux Kamarada" https://osdn.mirror.constant.com/storage/g/k/ka/kamarada/15.1/openSUSE_Leap_15.1/ kamarada
+```
+
+- [Purdue Linux Users Group](http://purduelug.org/) - West Lafayette, Indiana
+
+https://plug-mirror.rcac.purdue.edu/osdn/storage/g/k/ka/kamarada/15.1/
+
+```
+# zypper addrepo -f -K -n "Linux Kamarada" https://plug-mirror.rcac.purdue.edu/osdn/storage/g/k/ka/kamarada/15.1/openSUSE_Leap_15.1/ kamarada
 ```
 
 - [GigeNET](http://gigenet.com/) - Chicago, Illinois
